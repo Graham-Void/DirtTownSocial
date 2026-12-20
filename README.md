@@ -19,6 +19,22 @@ A friends menu, invites, and bigger games for **Dirt Town**.
 
 The mod keeps itself up to date -- new versions install the next time you launch.
 
+## Privacy
+
+The mod sends an **anonymous heartbeat** every few minutes so the author can count how
+many copies are active. It contains only:
+
+- a random id generated on your machine the first time it runs (not tied to your Steam,
+  Discord, name, or anything else), and
+- the mod version.
+
+No account, no personal data, and your IP address is not stored. The id is just a random
+number used to tell one running copy from another. It is used for nothing but a count of
+active copies.
+
+**To turn it off:** set `enabled=0` under `[stats]` in `DirtTownSocial.ini` (in the game
+folder). The mod works exactly the same with it off.
+
 ## Uninstall
 
 Delete `version.dll` from the game folder.
